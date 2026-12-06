@@ -11,3 +11,5 @@ Pillow
 google-genai
 python-docx
 PyMuPDF
+gradio
+opencv-python-headless
