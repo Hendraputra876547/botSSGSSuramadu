@@ -1,0 +1,5 @@
+timestamp,periode_laporan,user_id,nama_user,kategori_fitur,modul_target,kategori_sub,nama_file,status,alasan_error,durasi_detik,status_sla
+2026-12-04 00:08:29,202611,885426424,menggabut (@yhendraaa),AI_UTILITY,COMVIS,COMVIS,img_885426424_1031.jpg,SUKSES,-,1.5,AD-HOC
+2026-12-04 00:17:39,202611,885426424,menggabut (@yhendraaa),AI_UTILITY,COMVIS,COMVIS,img_885426424_1041.jpg,SUKSES,-,1.5,AD-HOC
+2026-12-04 00:25:00,202611,885426424,menggabut (@yhendraaa),AI_UTILITY,COMVIS,COMVIS,img_885426424_1048.jpg,SUKSES,-,1.5,AD-HOC
+2026-12-04 00:38:55,202609,885426424,menggabut (@yhendraaa),AI_UTILITY,C3MR,C3MR,2026-09-14_c3mr_pots.xls,SUKSES,-,58.47,AD-HOC

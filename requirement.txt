@@ -1,0 +1,13 @@
+pyTelegramBotAPI
+pandas
+openpyxl
+xlrd
+gspread
+google-auth
+google-api-python-client
+python-dotenv
+matplotlib
+Pillow
+google-genai
+python-docx
+PyMuPDF
